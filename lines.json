@@ -448,5 +448,55 @@
    "total": 190.0,
    "favwp": 94
   }
+ ],
+ "14": [
+  {
+   "mid": 4,
+   "fav": 1,
+   "dog": 4,
+   "spread": 12.0,
+   "total": 269.0,
+   "favwp": 61
+  },
+  {
+   "mid": 1,
+   "fav": 5,
+   "dog": 12,
+   "spread": 20.0,
+   "total": 205.0,
+   "favwp": 68
+  },
+  {
+   "mid": 5,
+   "fav": 3,
+   "dog": 6,
+   "spread": 22.0,
+   "total": 243.0,
+   "favwp": 70
+  },
+  {
+   "mid": 2,
+   "fav": 2,
+   "dog": 11,
+   "spread": 38.0,
+   "total": 165.0,
+   "favwp": 81
+  },
+  {
+   "mid": 6,
+   "fav": 7,
+   "dog": 9,
+   "spread": 44.5,
+   "total": 226.5,
+   "favwp": 85
+  },
+  {
+   "mid": 3,
+   "fav": 8,
+   "dog": 10,
+   "spread": 51.5,
+   "total": 228.5,
+   "favwp": 89
+  }
  ]
 }
